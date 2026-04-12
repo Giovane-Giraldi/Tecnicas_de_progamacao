@@ -1,4 +1,4 @@
-﻿Public Class Form2
+Public Class Form2
 
     Private Sub Form2_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Conecta_banco()
@@ -27,6 +27,7 @@
             End Select
 
             sql = "SELECT * FROM tb_produtos WHERE " & campo & " LIKE '" & txt_buscar.Text & "%'"
+            If db.State = 0 Then Conecta_banco()
             rs = db.Execute(sql)
 
             dgv_dados.Rows.Clear()
