@@ -1,4 +1,4 @@
-﻿﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class Form2
 
     Inherits System.Windows.Forms.Form
@@ -27,7 +27,6 @@ Partial Class Form2
         Me.MenuStrip1 = New System.Windows.Forms.MenuStrip()
         Me.LivrosToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.CadastroDeLivroToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-        Me.ConsultaDeLivroToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.dgv_dados = New System.Windows.Forms.DataGridView()
         Me.id_produto = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.txt_descricao = New System.Windows.Forms.DataGridViewTextBoxColumn()
@@ -39,7 +38,6 @@ Partial Class Form2
         Me.Coluna5 = New System.Windows.Forms.DataGridViewImageColumn()
         Me.Coluna6 = New System.Windows.Forms.DataGridViewImageColumn()
         Me.ToolStrip1 = New System.Windows.Forms.ToolStrip()
-        Me.btn_gravar = New System.Windows.Forms.ToolStripButton()
         Me.ToolStripLabel1 = New System.Windows.Forms.ToolStripLabel()
         Me.txt_buscar = New System.Windows.Forms.ToolStripTextBox()
         Me.ToolStripLabel2 = New System.Windows.Forms.ToolStripLabel()
@@ -61,7 +59,7 @@ Partial Class Form2
         '
         'LivrosToolStripMenuItem
         '
-        Me.LivrosToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.CadastroDeLivroToolStripMenuItem, Me.ConsultaDeLivroToolStripMenuItem})
+        Me.LivrosToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.CadastroDeLivroToolStripMenuItem})
         Me.LivrosToolStripMenuItem.Name = "LivrosToolStripMenuItem"
         Me.LivrosToolStripMenuItem.Size = New System.Drawing.Size(100, 20)
         Me.LivrosToolStripMenuItem.Text = "Gerenciamento"
@@ -71,12 +69,6 @@ Partial Class Form2
         Me.CadastroDeLivroToolStripMenuItem.Name = "CadastroDeLivroToolStripMenuItem"
         Me.CadastroDeLivroToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.CadastroDeLivroToolStripMenuItem.Text = "Cadastro de livro"
-        '
-        'ConsultaDeLivroToolStripMenuItem
-        '
-        Me.ConsultaDeLivroToolStripMenuItem.Name = "ConsultaDeLivroToolStripMenuItem"
-        Me.ConsultaDeLivroToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
-        Me.ConsultaDeLivroToolStripMenuItem.Text = "Consulta de livro"
         '
         'dgv_dados
         '
@@ -148,21 +140,12 @@ Partial Class Form2
         'ToolStrip1
         '
         Me.ToolStrip1.BackColor = System.Drawing.SystemColors.ActiveCaption
-        Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.btn_gravar, Me.ToolStripLabel1, Me.txt_buscar, Me.ToolStripLabel2, Me.cmb_campo, Me.ToolStripButton1})
+        Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.ToolStripLabel1, Me.txt_buscar, Me.ToolStripLabel2, Me.cmb_campo, Me.ToolStripButton1})
         Me.ToolStrip1.Location = New System.Drawing.Point(0, 24)
         Me.ToolStrip1.Name = "ToolStrip1"
         Me.ToolStrip1.Size = New System.Drawing.Size(970, 25)
         Me.ToolStrip1.TabIndex = 29
         Me.ToolStrip1.Text = "ToolStrip1"
-        '
-        'btn_gravar
-        '
-        Me.btn_gravar.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
-        Me.btn_gravar.Image = CType(resources.GetObject("btn_gravar.Image"), System.Drawing.Image)
-        Me.btn_gravar.ImageTransparentColor = System.Drawing.Color.Magenta
-        Me.btn_gravar.Name = "btn_gravar"
-        Me.btn_gravar.Size = New System.Drawing.Size(23, 22)
-        Me.btn_gravar.Text = "ToolStripButton1"
         '
         'ToolStripLabel1
         '
@@ -223,7 +206,6 @@ Partial Class Form2
     Friend WithEvents LivrosToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents dgv_dados As DataGridView
     Friend WithEvents ToolStrip1 As ToolStrip
-    Friend WithEvents btn_gravar As ToolStripButton
     Friend WithEvents ToolStripLabel1 As ToolStripLabel
     Friend WithEvents txt_buscar As ToolStripTextBox
     Friend WithEvents ToolStripLabel2 As ToolStripLabel
@@ -244,8 +226,6 @@ Partial Class Form2
     End Sub
 
     Friend WithEvents CadastroDeLivroToolStripMenuItem As ToolStripMenuItem
-    Friend WithEvents ConsultaDeLivroToolStripMenuItem As ToolStripMenuItem
-
 
 
 End Class
