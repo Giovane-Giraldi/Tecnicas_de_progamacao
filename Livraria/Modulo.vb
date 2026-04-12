@@ -1,4 +1,4 @@
-Module Modulo
+﻿Module Modulo
 
     Public diretorio As String
     Public db As New ADODB.Connection
