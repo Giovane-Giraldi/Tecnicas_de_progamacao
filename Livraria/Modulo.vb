@@ -1,4 +1,4 @@
-﻿Module Modulo
+Module Modulo
 
     Public diretorio As String
     Public db As New ADODB.Connection
@@ -16,6 +16,8 @@
 
     Sub Carregar_dados()
         Try
+            If db.State = 0 Then Conecta_banco()
+
             sql = "SELECT * FROM tb_produtos ORDER BY descricao ASC"
             rs = db.Execute(sql)
 
@@ -63,7 +65,11 @@
             .txt_custo.Clear()
             .txt_venda.Clear()
             .cmb_data_lote.Value = Now
-            .img_foto.Load(Application.StartupPath & "\fotos\adicionar_livro.png")
+            Try
+                .img_foto.Load(Application.StartupPath & "\fotos\adicionar_livro.png")
+            Catch
+            End Try
+
         End With
     End Sub
 
