@@ -1,7 +1,8 @@
-﻿Public Class Form1
+Public Class Form1
 
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Conecta_banco()
+
     End Sub
 
     Private Sub img_foto_Click(sender As Object, e As EventArgs) Handles img_foto.Click
@@ -43,12 +44,14 @@
                   txt_custo.Text.Replace(",", ".") & ", " &
                   txt_venda.Text.Replace(",", ".") & ", " &
                   "'" & diretorio & "')"
-
+            If db.State = 0 Then Conecta_banco()
             db.Execute(sql)
 
             MsgBox("Produto cadastrado!")
 
             Limpar_cadastro()
+            Form2.ShowDialog()
+            Me.Close()
 
         Catch ex As Exception
             MsgBox("Erro: " & ex.Message)
